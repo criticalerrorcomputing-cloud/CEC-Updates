@@ -1,0 +1,19 @@
+{
+  "manifest": {
+    "format": "cec-updates-v1",
+    "product": "criticalrgb",
+    "repository": "criticalerrorcomputing-cloud/CriticalRGB",
+    "repositoryId": 1502722599,
+    "ownerId": 225439076,
+    "issued": 1797719036,
+    "expires": 1829255036,
+    "stable": {
+      "version": "0.0.26",
+      "name": "CriticalRGB-0.0.26-win-x64.msi",
+      "size": 29401088,
+      "digest": "008f469a6420f00ec9295b8a396cb34d00426e0d5d4a7d3f263d29591b116c98"
+    },
+    "beta": null
+  },
+  "signature": "1L2OjdoAbhgjTdOYWIn69bs85CKMxV4x3gf0Q1d96B1OYl5phadPukikApe41bPTdR+o/LfHMCB6VjbBql6Maw=="
+}
