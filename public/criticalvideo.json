@@ -1,0 +1,20 @@
+{
+  "manifest": {
+    "format": "cec-updates-v1",
+    "product": "criticalvideo",
+    "repository": "criticalerrorcomputing-cloud/CriticalVideo",
+    "repositoryId": 1506312269,
+    "ownerId": 225439076,
+    "issued": 1797895819,
+    "expires": 1829431819,
+    "stable": null,
+    "beta": null,
+    "alpha": {
+      "version": "0.1.6",
+      "name": "CriticalVideo-0.1.6-win-x64.msi",
+      "size": 29659136,
+      "digest": "e37774008c3a082421bb0cdeb5b8827dc68943b91ef06d90c1cd9303fcad5ff0"
+    }
+  },
+  "signature": "17qRdyTX5z50gWoauB6dlfex9vzGTyw0rqdfG9MB52WIG8GXJVrwAm1Vdl0TMNEcnkNi5wRGt7Vr9jHNwQuAIw=="
+}
