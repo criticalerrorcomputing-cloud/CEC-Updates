@@ -1,0 +1,20 @@
+{
+  "manifest": {
+    "format": "cec-updates-v1",
+    "product": "criticalsound",
+    "repository": "criticalerrorcomputing-cloud/CriticalSound",
+    "repositoryId": 1506211492,
+    "ownerId": 225439076,
+    "issued": 1797888516,
+    "expires": 1829424516,
+    "stable": null,
+    "beta": null,
+    "alpha": {
+      "version": "0.1.2",
+      "name": "CriticalSound-0.1.2-win-x64.msi",
+      "size": 29007872,
+      "digest": "795f2108d77323a1bf71fd0e88576bfc94ec2cf62fca00fdfcb88544b08a03cd"
+    }
+  },
+  "signature": "OLr+Yxkwc+eNrP1/o4aJcndWaXPYwA+IHkHCVpIHbo7r7eaBpTBvpJcQC8xrLj5V6X8tF/N1H02FTWQmKU4IsA=="
+}
