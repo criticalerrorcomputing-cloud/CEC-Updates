@@ -1,0 +1,21 @@
+{
+  "manifest": {
+    "format": "cec-updates-v1",
+    "kind": "setup",
+    "product": "readycheck",
+    "repository": "criticalerrorcomputing-cloud/CriticalReadyCheck",
+    "repositoryId": 1506226880,
+    "ownerId": 225439076,
+    "issued": 1797890725,
+    "expires": 1829426725,
+    "stable": null,
+    "beta": null,
+    "alpha": {
+      "version": "0.1.1",
+      "name": "CriticalReadyCheck-0.1.1-Setup-x64.exe",
+      "size": 33228800,
+      "digest": "20f1bd51192a4c724930bf0e27eefdc3038f40a6948b31f62a2c6a1db36fa785"
+    }
+  },
+  "signature": "z1GjW8i162EZ1c+cOARWMXJDN5qswbBnpNwYxmY77UZaFY1GmJUFf6H2628KQ2E3Ng6xuhx66gsDax6v5z85xw=="
+}

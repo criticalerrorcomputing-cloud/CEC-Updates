@@ -1,0 +1,21 @@
+{
+  "manifest": {
+    "format": "cec-updates-v1",
+    "kind": "setup",
+    "product": "criticalrgb",
+    "repository": "criticalerrorcomputing-cloud/CriticalRGB",
+    "repositoryId": 1502722599,
+    "ownerId": 225439076,
+    "issued": 1797890733,
+    "expires": 1829426733,
+    "stable": {
+      "version": "0.0.66",
+      "name": "CriticalRGB-0.0.66-Setup-x64.exe",
+      "size": 44585984,
+      "digest": "fef38957e04bb69f03bf5fd4e3c5e9074da836b697b577f4d76d166d3d9a87b2"
+    },
+    "beta": null,
+    "alpha": null
+  },
+  "signature": "FIQ/vF+Cub2mDDVQ0qZtbfCDfN5ulFrm5Piej0OG8NX7sgyJp9NULIBpLCfBil1U8ZurYSL/qTfZdsolJYOjjQ=="
+}

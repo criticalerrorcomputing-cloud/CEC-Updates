@@ -1,0 +1,21 @@
+{
+  "manifest": {
+    "format": "cec-updates-v1",
+    "kind": "setup",
+    "product": "criticalsound",
+    "repository": "criticalerrorcomputing-cloud/CriticalSound",
+    "repositoryId": 1506211492,
+    "ownerId": 225439076,
+    "issued": 1797890727,
+    "expires": 1829426727,
+    "stable": null,
+    "beta": null,
+    "alpha": {
+      "version": "0.1.4",
+      "name": "CriticalSound-0.1.4-Setup-x64.exe",
+      "size": 31026176,
+      "digest": "f2034d8a6993fdc007a3d460d76acea625d4a9562a057077ab9a8d0add0f12e0"
+    }
+  },
+  "signature": "ujhOSMbftOTDjNK4TfKtcybeiFvckn2yfl37TBrpfKriRkUOxL+bpY34v2r4jt9mpLUTfEkS1oOgkZDuEeoRTA=="
+}

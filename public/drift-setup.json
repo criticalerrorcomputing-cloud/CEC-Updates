@@ -1,0 +1,21 @@
+{
+  "manifest": {
+    "format": "cec-updates-v1",
+    "kind": "setup",
+    "product": "drift",
+    "repository": "criticalerrorcomputing-cloud/CEC-Drift",
+    "repositoryId": 1503726109,
+    "ownerId": 225439076,
+    "issued": 1797890730,
+    "expires": 1829426730,
+    "stable": {
+      "version": "0.3.27",
+      "name": "CECDrift-0.3.27-Setup-x64.exe",
+      "size": 31336448,
+      "digest": "336e357b9e0910351da68f135fca6cf23ef52faf2c7ced236df84b32c895e24f"
+    },
+    "beta": null,
+    "alpha": null
+  },
+  "signature": "LqZJkItnTV69S6gu24OKjqIyhj8L3trzbpDVxmClwdQqxew6XZbGMhfD6c7pl0ZcqfbGEqNAk7ICxnZjM4Dtaw=="
+}
