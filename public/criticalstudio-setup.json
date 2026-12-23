@@ -1,0 +1,21 @@
+{
+  "manifest": {
+    "format": "cec-updates-v1",
+    "kind": "setup",
+    "product": "criticalstudio",
+    "repository": "criticalerrorcomputing-cloud/CriticalStudio",
+    "repositoryId": 1509015547,
+    "ownerId": 225439076,
+    "issued": 1798053437,
+    "expires": 1829589437,
+    "stable": null,
+    "beta": null,
+    "alpha": {
+      "version": "0.2.0",
+      "name": "CriticalStudio-0.2.0-Setup-x64.exe",
+      "size": 31752704,
+      "digest": "010de0e071fc06a07d790642ca0bb957c075860bafd205efc277527d79d4c2f0"
+    }
+  },
+  "signature": "wqP8+m36GCWCO5sWupubv59f6ehGTrMtj2r8IWJ+MRQBMkX4SjFW3482u6MzDckGVtr12Qbgt8HuM4EjE/AIqQ=="
+}
