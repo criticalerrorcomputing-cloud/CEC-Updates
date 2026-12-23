@@ -5,15 +5,15 @@
     "repository": "criticalerrorcomputing-cloud/CEC-Drift",
     "repositoryId": 1503726109,
     "ownerId": 225439076,
-    "issued": 1798004040,
-    "expires": 1829540040,
+    "issued": 1798048370,
+    "expires": 1829584370,
     "stable": {
-      "version": "0.3.34",
-      "name": "CECDrift-0.3.34-win-x64.msi",
-      "size": 29532160,
-      "digest": "05d13d25acde0a19be69b861f593581d5402d156cb78142682273b708567e05e"
+      "version": "0.3.35",
+      "name": "CECDrift-0.3.35-win-x64.msi",
+      "size": 29958144,
+      "digest": "ed6a17c6ccf2525e0a521ce5c143068d1772d0a5b78a5247244cab9fdcea4306"
     },
     "beta": null
   },
-  "signature": "Gs/mIxCXOt6NtCRAX0hpqbpvWeKWhOABSNHMmj/H7d/Ux5XRrg4wgGxSVkuCxz0ln5G3XcCP8m1T7yzI2/h9eg=="
+  "signature": "gHQyhvS1/SGkz+RrzPbPCrQ/a5kwsTe8AZ0r6hKFkS1AQub9KFPaD6UKP23UuhQnSK0ggwFv7FRiT0xy8upynQ=="
 }
