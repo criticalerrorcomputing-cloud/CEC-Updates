@@ -6,16 +6,16 @@
     "repository": "criticalerrorcomputing-cloud/CriticalVideo",
     "repositoryId": 1506312269,
     "ownerId": 225439076,
-    "issued": 1798001924,
-    "expires": 1829537924,
+    "issued": 1798004086,
+    "expires": 1829540086,
     "stable": null,
     "beta": null,
     "alpha": {
-      "version": "0.1.11",
-      "name": "CriticalVideo-0.1.11-Setup-x64.exe",
-      "size": 31799296,
-      "digest": "b6d1df6afe415d7e29d7f059d12fe05b2d6b06cc08c8c1599fce2f2978730746"
+      "version": "0.1.12",
+      "name": "CriticalVideo-0.1.12-Setup-x64.exe",
+      "size": 31823872,
+      "digest": "e61a431555a7b8516947f9d8170609b03a0e974c7805df298eabcd28fe1503ad"
     }
   },
-  "signature": "SRWz2OcAQAfH0PxBYius2WY3YxfIPYISoF+vnfgOBpKzNoja/XLI4bYwFppRWX8Rd/H6BRdhunt+vFE6xeYEbg=="
+  "signature": "8SsXeqcTSOubyU8JW1aTiehl14DBClgTXreTvx25x2rYX9UgK+9pNQN5ZqbWmFMBiAhfIaRzBZUD94XbWQuPkg=="
 }
