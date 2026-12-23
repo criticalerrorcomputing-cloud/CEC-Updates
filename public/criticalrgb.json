@@ -5,15 +5,15 @@
     "repository": "criticalerrorcomputing-cloud/CriticalRGB",
     "repositoryId": 1502722599,
     "ownerId": 225439076,
-    "issued": 1798003943,
-    "expires": 1829539943,
+    "issued": 1798048399,
+    "expires": 1829584399,
     "stable": {
-      "version": "0.0.72",
-      "name": "CriticalRGB-0.0.72-win-x64.msi",
-      "size": 42985642,
-      "digest": "9654773da7941466e294ea8cf81ea9a806b23f1ebb936b5cdadd6ac5b9b9acc8"
+      "version": "0.0.73",
+      "name": "CriticalRGB-0.0.73-win-x64.msi",
+      "size": 42973403,
+      "digest": "3e1f5436e5f5e0f0610fb250d3370d71d4d844bf2d0dddccbd8fde02e44e5de2"
     },
     "beta": null
   },
-  "signature": "jGyjLlKLchL7PcgARprrjqAir/nyhZBz24LSAdhm90TQrZLMmp21ypXIjXGrhk6YyzpDOxEW3mVyl052namxjA=="
+  "signature": "Qjep6EzwuVWdPvU9QVOkBhGYUAh1YnLLiUFaV/rTvjNwKt9uPpdeLG8Gwi26dVOZdvum4FDdjQ58DucWo0nk/Q=="
 }
