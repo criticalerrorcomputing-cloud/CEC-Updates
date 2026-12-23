@@ -5,16 +5,16 @@
     "repository": "criticalerrorcomputing-cloud/CriticalSound",
     "repositoryId": 1506211492,
     "ownerId": 225439076,
-    "issued": 1797997764,
-    "expires": 1829533764,
+    "issued": 1797998869,
+    "expires": 1829534869,
     "stable": null,
     "beta": null,
     "alpha": {
-      "version": "0.1.12",
-      "name": "CriticalSound-0.1.12-win-x64.msi",
-      "size": 29274112,
-      "digest": "a0b3cd21241e198c77b935762928b2bf98b2df246fae1a6d22b9edb8d4b64eec"
+      "version": "0.1.13",
+      "name": "CriticalSound-0.1.13-win-x64.msi",
+      "size": 29282304,
+      "digest": "000b5d9c7f27f54baeb06c04c55d365fafac2a8f06b5f62c1501b52bc4b01194"
     }
   },
-  "signature": "hH+dqIvDpq2ObziiX6AB5bMYBmidjWEQ6oul5TH08qmLIq1MPwXqQheLsjiomFVmh7e9rTnoQ/5RzD6pf0lUBA=="
+  "signature": "Qm5Q7rH0EAJ/VhggvYbmBuNDWn87RWtMlRoLcf5l5A2LApufop2qa5qGjRE0AJwBeNrU+e0sJfey5MnZlCSLuw=="
 }
