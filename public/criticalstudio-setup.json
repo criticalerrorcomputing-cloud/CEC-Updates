@@ -6,16 +6,16 @@
     "repository": "criticalerrorcomputing-cloud/CriticalStudio",
     "repositoryId": 1509015547,
     "ownerId": 225439076,
-    "issued": 1798053437,
-    "expires": 1829589437,
+    "issued": 1798056526,
+    "expires": 1829592526,
     "stable": null,
     "beta": null,
     "alpha": {
-      "version": "0.2.0",
-      "name": "CriticalStudio-0.2.0-Setup-x64.exe",
-      "size": 31752704,
-      "digest": "010de0e071fc06a07d790642ca0bb957c075860bafd205efc277527d79d4c2f0"
+      "version": "0.2.1",
+      "name": "CriticalStudio-0.2.1-Setup-x64.exe",
+      "size": 31755264,
+      "digest": "c90063f2e38a89c2a7055d11e67787fbdb389bdc85687bcc5b1ac8e8990c1be6"
     }
   },
-  "signature": "wqP8+m36GCWCO5sWupubv59f6ehGTrMtj2r8IWJ+MRQBMkX4SjFW3482u6MzDckGVtr12Qbgt8HuM4EjE/AIqQ=="
+  "signature": "kr3uIswb6M/owkXbMeYmvbCZ9jGCM3uxQFZZz4RtFVGpwIx0A9PUk9oPH9lUwlV41V+oYKVqOX//x6K8az2Vow=="
 }
