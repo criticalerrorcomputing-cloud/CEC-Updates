@@ -6,16 +6,16 @@
     "repository": "criticalerrorcomputing-cloud/CriticalRGB",
     "repositoryId": 1502722599,
     "ownerId": 225439076,
-    "issued": 1798071412,
-    "expires": 1829607412,
+    "issued": 1798319891,
+    "expires": 1829855891,
     "stable": {
-      "version": "0.0.77",
-      "name": "CriticalRGB-0.0.77-Setup-x64.exe",
-      "size": 45090304,
-      "digest": "1d9dbad156a62a8c762677b0ed2411ce71d90ee4997c32ce4df72b733d7acdaf"
+      "version": "0.0.78",
+      "name": "CriticalRGB-0.0.78-Setup-x64.exe",
+      "size": 45110784,
+      "digest": "91db9ae291e114a899d706d59808e1f86e593784b3dbaa120ddf063222dc679a"
     },
     "beta": null,
     "alpha": null
   },
-  "signature": "9uG9tFqJr/GZSCtqNy4ekzIZDxlZjdD/bUeRVdNfn98E3XwVQ29/jpXNdjQvMNSAOZbB6VJC2kp8+SRH3t3bpA=="
+  "signature": "5JSXyj2Cnf7NG3rE+BMzPALTVDZBPMJTI+E7t6cwx9H9ztt1EQL1B7fUR2gCXByGBA1Yd52aB3B2Qr4WKOOb8g=="
 }
