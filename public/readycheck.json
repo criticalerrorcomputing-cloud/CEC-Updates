@@ -5,16 +5,16 @@
     "repository": "criticalerrorcomputing-cloud/CriticalReadyCheck",
     "repositoryId": 1506226880,
     "ownerId": 225439076,
-    "issued": 1798405287,
-    "expires": 1829941287,
+    "issued": 1798575512,
+    "expires": 1830111512,
     "stable": null,
     "beta": null,
     "alpha": {
-      "version": "0.1.20",
-      "name": "CriticalReadyCheck-0.1.20-win-x64.msi",
-      "size": 30969856,
-      "digest": "b7b2ab0ff13a55e927bdf456232f54619986cac61dc99675697fc35bf11b4c41"
+      "version": "0.1.21",
+      "name": "CriticalReadyCheck-0.1.21-win-x64.msi",
+      "size": 30965760,
+      "digest": "8187d496b1cfb946c2cfc59f2f8667e7e30fdb0d979d49520d77006c8477f814"
     }
   },
-  "signature": "Lcuwr5cAvT6VbFeoaL9ToiHpp5XU/GAykKLdKArpDPE5FhR+8aBVhnkIr4JpK+VqvxtbAUs2aSgct9Krb/RV7Q=="
+  "signature": "mNsp2MI5mtwETe9KJv9XlhgSmdsxcIKyrQ0PegL392j0gX8YQdbPBD8DBN94jjatXVjVEnmMe0lSzh3u8+LzgA=="
 }
