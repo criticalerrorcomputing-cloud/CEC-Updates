@@ -5,16 +5,16 @@
     "repository": "criticalerrorcomputing-cloud/CriticalVideo",
     "repositoryId": 1506312269,
     "ownerId": 225439076,
-    "issued": 1798405303,
-    "expires": 1829941303,
+    "issued": 1798575521,
+    "expires": 1830111521,
     "stable": null,
     "beta": null,
     "alpha": {
-      "version": "0.1.17",
-      "name": "CriticalVideo-0.1.17-win-x64.msi",
-      "size": 29712384,
-      "digest": "983620904920d0d17dcdcbde222bb28ac323e53cae2769e1c9ddaa10bc950d21"
+      "version": "0.1.18",
+      "name": "CriticalVideo-0.1.18-win-x64.msi",
+      "size": 29728768,
+      "digest": "95a94c0101b4eff30c30aefa072805b717b74dc0d717bf78bd3110b0f899b6e2"
     }
   },
-  "signature": "TV5015LPT82pDJe+1jD/7ReWwuXZu8KSUauxflmT9elOWZULlbZ5moWK4+M2EUguno62sbMz0ni9HCZf5xRCKw=="
+  "signature": "FfGLFeaF6p3QKRg4+W2U5SC1b06T2HeEmYV6UNvGMcv/rSVFTyB5qFMESxpIcVtGeQeB9JpsW8BRu0J5VOWpQQ=="
 }
